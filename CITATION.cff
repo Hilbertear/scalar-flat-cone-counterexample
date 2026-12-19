@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the mathematical preprint."
+title: "Logarithmic Convergence at the Vertex of a Scalar-Flat Kähler Cone"
+authors:
+  - family-names: Guo
+    given-names: Wenjiong
+    affiliation: Fudan University
+version: "1"
+date-released: "2026-12-20"
+url: "https://github.com/Hilbertear/scalar-flat-cone-counterexample"
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Guo
+      given-names: Wenjiong
+  title: "Logarithmic Convergence at the Vertex of a Scalar-Flat Kähler Cone"
+  year: 2026
+  notes: "Preprint, v1 (AI-generated draft, not independently verified or peer reviewed)"
+  url: "https://github.com/Hilbertear/scalar-flat-cone-counterexample"
